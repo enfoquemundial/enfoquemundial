@@ -140,6 +140,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.enfoquemundial.com/politica/pagina/6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.enfoquemundial.com/politica-internacional/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -208,6 +213,12 @@
     <loc>https://www.enfoquemundial.com/autor/redaccion/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.enfoquemundial.com/politica/espana-asi-funcionan-los-plazos-de-investidura-si-ningun-partido-logra-mayoria-absoluta-1795900403888/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.enfoquemundial.com/cultura/roberto-gomez-bolanos-la-historia-detras-del-genio-que-conquisto-a-latinoamerica-con-humor-y-vivio-un-gran-amor-1795891340979/</loc>
